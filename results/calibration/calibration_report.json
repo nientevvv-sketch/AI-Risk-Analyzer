@@ -1,0 +1,52 @@
+{
+    "model": "risk_model_92_candidate",
+    "test_rows": 1364,
+    "positive_cases": 44,
+    "positive_rate": 0.03225806451612903,
+    "threshold": 0.08000000000000002,
+    "brier_score": 0.02248867302052786,
+    "log_loss": 0.07595001868022691,
+    "confusion_matrix": {
+        "TN": 1231,
+        "FP": 89,
+        "FN": 10,
+        "TP": 34
+    },
+    "calibration_bins": [
+        {
+            "bin": 1,
+            "mean_predicted_probability": 0.0,
+            "actual_positive_rate": 0.0
+        },
+        {
+            "bin": 2,
+            "mean_predicted_probability": 0.005000000000000004,
+            "actual_positive_rate": 0.0
+        },
+        {
+            "bin": 3,
+            "mean_predicted_probability": 0.010000000000000005,
+            "actual_positive_rate": 0.012345679012345678
+        },
+        {
+            "bin": 4,
+            "mean_predicted_probability": 0.017009803921568607,
+            "actual_positive_rate": 0.0
+        },
+        {
+            "bin": 5,
+            "mean_predicted_probability": 0.042535211267605635,
+            "actual_positive_rate": 0.04929577464788732
+        },
+        {
+            "bin": 6,
+            "mean_predicted_probability": 0.22523437500000004,
+            "actual_positive_rate": 0.28125
+        }
+    ],
+    "interpretation": {
+        "brier_score": "Lower is better. A value of zero means perfect probability predictions.",
+        "calibration": "Compare mean predicted probability with actual positive rate in each bin.",
+        "important_note": "Calibration metrics were calculated on the held-out test set. No calibration transformation was fitted."
+    }
+}

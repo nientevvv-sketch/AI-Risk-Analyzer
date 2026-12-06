@@ -1,0 +1,835 @@
+{
+    "task_name": "Company Bankruptcy Prediction",
+    "positive_class": 1,
+    "threshold": 0.08000000000000002,
+    "features": [
+        {
+            "name": " ROA(C) before interest and depreciation before interest",
+            "label": "Roa(C) Before Interest And Depreciation Before Interest",
+            "type": "number",
+            "min": 0.0242772875737337,
+            "max": 1.0,
+            "default": 0.502705601325988,
+            "step": 0.01
+        },
+        {
+            "name": " ROA(A) before interest and % after tax",
+            "label": "Roa(A) Before Interest And % After Tax",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.954535542956825,
+            "default": 0.55952900130833,
+            "step": 0.01
+        },
+        {
+            "name": " ROA(B) before interest and depreciation after tax",
+            "label": "Roa(B) Before Interest And Depreciation After Tax",
+            "type": "number",
+            "min": 0.0335135713903313,
+            "max": 0.957760051394614,
+            "default": 0.552224423148991,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Gross Margin",
+            "label": "Operating Gross Margin",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.665150838149873,
+            "default": 0.605990285244815,
+            "step": 0.01
+        },
+        {
+            "name": " Realized Sales Gross Margin",
+            "label": "Realized Sales Gross Margin",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.666022859943211,
+            "default": 0.60591821732801,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Profit Rate",
+            "label": "Operating Profit Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.999021661638436,
+            "step": 0.01
+        },
+        {
+            "name": " Pre-tax net Interest Rate",
+            "label": "Pre-Tax Net Interest Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.797461950492651,
+            "step": 0.01
+        },
+        {
+            "name": " After-tax net Interest Rate",
+            "label": "After-Tax Net Interest Rate",
+            "type": "number",
+            "min": 0.0842855967361087,
+            "max": 1.0,
+            "default": 0.80937493815626,
+            "step": 0.01
+        },
+        {
+            "name": " Non-industry income and expenditure/revenue",
+            "label": "Non-Industry Income And Expenditure/Revenue",
+            "type": "number",
+            "min": 0.235089654585669,
+            "max": 1.0,
+            "default": 0.303525251131211,
+            "step": 0.01
+        },
+        {
+            "name": " Continuous interest rate (after tax)",
+            "label": "Continuous Interest Rate (After Tax)",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.781633974654252,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Expense Rate",
+            "label": "Operating Expense Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 9990000000.0,
+            "default": 0.000269664303789096,
+            "step": 0.01
+        },
+        {
+            "name": " Research and development expense rate",
+            "label": "Research And Development Expense Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 9980000000.0,
+            "default": 509000000.0,
+            "step": 0.01
+        },
+        {
+            "name": " Cash flow rate",
+            "label": "Cash Flow Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.643610712698053,
+            "default": 0.465101532422435,
+            "step": 0.01
+        },
+        {
+            "name": " Interest-bearing debt interest rate",
+            "label": "Interest-Bearing Debt Interest Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 990000000.0,
+            "default": 0.000322032203220322,
+            "step": 0.01
+        },
+        {
+            "name": " Tax rate (A)",
+            "label": "Tax Rate (A)",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.070452474946857,
+            "step": 0.01
+        },
+        {
+            "name": " Net Value Per Share (B)",
+            "label": "Net Value Per Share (B)",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.549197252538873,
+            "default": 0.184020900931271,
+            "step": 0.01
+        },
+        {
+            "name": " Net Value Per Share (A)",
+            "label": "Net Value Per Share (A)",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.549197252538873,
+            "default": 0.184020900931271,
+            "step": 0.01
+        },
+        {
+            "name": " Net Value Per Share (C)",
+            "label": "Net Value Per Share (C)",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.549197252538873,
+            "default": 0.184020900931271,
+            "step": 0.01
+        },
+        {
+            "name": " Persistent EPS in the Last Four Seasons",
+            "label": "Persistent Eps In The Last Four Seasons",
+            "type": "number",
+            "min": 0.0785667013330812,
+            "max": 1.0,
+            "default": 0.224354731965586,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Flow Per Share",
+            "label": "Cash Flow Per Share",
+            "type": "number",
+            "min": 0.209450378439556,
+            "max": 1.0,
+            "default": 0.322416354247719,
+            "step": 0.01
+        },
+        {
+            "name": " Revenue Per Share (Yuan ¥)",
+            "label": "Revenue Per Share (Yuan ¥)",
+            "type": "number",
+            "min": 0.0,
+            "max": 1510000000.0,
+            "default": 0.0272547151262156,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Profit Per Share (Yuan ¥)",
+            "label": "Operating Profit Per Share (Yuan ¥)",
+            "type": "number",
+            "min": 0.0139239475612735,
+            "max": 1.0,
+            "default": 0.104144613630812,
+            "step": 0.01
+        },
+        {
+            "name": " Per Share Net profit before tax (Yuan ¥)",
+            "label": "Per Share Net Profit Before Tax (Yuan ¥)",
+            "type": "number",
+            "min": 0.00911350455675226,
+            "max": 1.0,
+            "default": 0.179483317014386,
+            "step": 0.01
+        },
+        {
+            "name": " Realized Sales Gross Profit Growth Rate",
+            "label": "Realized Sales Gross Profit Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.0834548365211567,
+            "default": 0.0221022941610785,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Profit Growth Rate",
+            "label": "Operating Profit Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.863706719508422,
+            "default": 0.8480435690376,
+            "step": 0.01
+        },
+        {
+            "name": " After-tax Net Profit Growth Rate",
+            "label": "After-Tax Net Profit Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.689437170215796,
+            "step": 0.01
+        },
+        {
+            "name": " Regular Net Profit Growth Rate",
+            "label": "Regular Net Profit Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.689437256777117,
+            "step": 0.01
+        },
+        {
+            "name": " Continuous Net Profit Growth Rate",
+            "label": "Continuous Net Profit Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.243455953119357,
+            "default": 0.217597857814929,
+            "step": 0.01
+        },
+        {
+            "name": " Total Asset Growth Rate",
+            "label": "Total Asset Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 9980000000.0,
+            "default": 6390000000.0,
+            "step": 0.01
+        },
+        {
+            "name": " Net Value Growth Rate",
+            "label": "Net Value Growth Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 1350000000.0,
+            "default": 0.000461481388946936,
+            "step": 0.01
+        },
+        {
+            "name": " Total Asset Return Growth Rate Ratio",
+            "label": "Total Asset Return Growth Rate Ratio",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.285429439510144,
+            "default": 0.264045659758647,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Reinvestment %",
+            "label": "Cash Reinvestment %",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.75994746842517,
+            "default": 0.380434782608696,
+            "step": 0.01
+        },
+        {
+            "name": " Current Ratio",
+            "label": "Current Ratio",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.010585926408966,
+            "step": 0.01
+        },
+        {
+            "name": " Quick Ratio",
+            "label": "Quick Ratio",
+            "type": "number",
+            "min": 0.000102933672037101,
+            "max": 9230000000.0,
+            "default": 0.00739749989706633,
+            "step": 0.01
+        },
+        {
+            "name": " Interest Expense Ratio",
+            "label": "Interest Expense Ratio",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.892562430651635,
+            "default": 0.630700949302064,
+            "step": 0.01
+        },
+        {
+            "name": " Total debt/Total net worth",
+            "label": "Total Debt/Total Net Worth",
+            "type": "number",
+            "min": 0.00011125397824164,
+            "max": 5930000000.0,
+            "default": 0.0055189268550689,
+            "step": 0.01
+        },
+        {
+            "name": " Debt ratio %",
+            "label": "Debt Ratio %",
+            "type": "number",
+            "min": 0.000272092390482813,
+            "max": 1.0,
+            "default": 0.11107416029265,
+            "step": 0.01
+        },
+        {
+            "name": " Net worth/Assets",
+            "label": "Net Worth/Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.999727907609517,
+            "default": 0.88892583970735,
+            "step": 0.01
+        },
+        {
+            "name": " Long-term fund suitability ratio (A)",
+            "label": "Long-Term Fund Suitability Ratio (A)",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.00563493654540261,
+            "step": 0.01
+        },
+        {
+            "name": " Borrowing dependency",
+            "label": "Borrowing Dependency",
+            "type": "number",
+            "min": 0.187124091052444,
+            "max": 0.887434771619588,
+            "default": 0.372645571403968,
+            "step": 0.01
+        },
+        {
+            "name": " Contingent liabilities/Net worth",
+            "label": "Contingent Liabilities/Net Worth",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.0707145120405577,
+            "default": 0.00536584771375646,
+            "step": 0.01
+        },
+        {
+            "name": " Operating profit/Paid-in capital",
+            "label": "Operating Profit/Paid-In Capital",
+            "type": "number",
+            "min": 0.0139234940641946,
+            "max": 1.0,
+            "default": 0.10402722816617,
+            "step": 0.01
+        },
+        {
+            "name": " Net profit before tax/Paid-in capital",
+            "label": "Net Profit Before Tax/Paid-In Capital",
+            "type": "number",
+            "min": 0.0524394842017947,
+            "max": 1.0,
+            "default": 0.178274639921575,
+            "step": 0.01
+        },
+        {
+            "name": " Inventory and accounts receivable/Net value",
+            "label": "Inventory And Accounts Receivable/Net Value",
+            "type": "number",
+            "min": 0.351418699584552,
+            "max": 1.0,
+            "default": 0.400117627672245,
+            "step": 0.01
+        },
+        {
+            "name": " Total Asset Turnover",
+            "label": "Total Asset Turnover",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.118440779610195,
+            "step": 0.01
+        },
+        {
+            "name": " Accounts Receivable Turnover",
+            "label": "Accounts Receivable Turnover",
+            "type": "number",
+            "min": 0.0,
+            "max": 9740000000.0,
+            "default": 0.000973897517575807,
+            "step": 0.01
+        },
+        {
+            "name": " Average Collection Days",
+            "label": "Average Collection Days",
+            "type": "number",
+            "min": 0.0,
+            "max": 9730000000.0,
+            "default": 0.00655118970868895,
+            "step": 0.01
+        },
+        {
+            "name": " Inventory Turnover Rate (times)",
+            "label": "Inventory Turnover Rate (Times)",
+            "type": "number",
+            "min": 0.000100122267631789,
+            "max": 9990000000.0,
+            "default": 0.000739643698478352,
+            "step": 0.01
+        },
+        {
+            "name": " Fixed Assets Turnover Frequency",
+            "label": "Fixed Assets Turnover Frequency",
+            "type": "number",
+            "min": 0.0,
+            "max": 9990000000.0,
+            "default": 0.000611250180613837,
+            "step": 0.01
+        },
+        {
+            "name": " Net Worth Turnover Rate (times)",
+            "label": "Net Worth Turnover Rate (Times)",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.847741935483871,
+            "default": 0.0295161290322581,
+            "step": 0.01
+        },
+        {
+            "name": " Revenue per person",
+            "label": "Revenue Per Person",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.018421632419253,
+            "step": 0.01
+        },
+        {
+            "name": " Operating profit per person",
+            "label": "Operating Profit Per Person",
+            "type": "number",
+            "min": 0.0509147237737726,
+            "max": 0.97817778883336,
+            "default": 0.395762194432509,
+            "step": 0.01
+        },
+        {
+            "name": " Allocation rate per person",
+            "label": "Allocation Rate Per Person",
+            "type": "number",
+            "min": 0.0,
+            "max": 8520000000.0,
+            "default": 0.00788865607095126,
+            "step": 0.01
+        },
+        {
+            "name": " Working Capital to Total Assets",
+            "label": "Working Capital To Total Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.81004300953484,
+            "step": 0.01
+        },
+        {
+            "name": " Quick Assets/Total Assets",
+            "label": "Quick Assets/Total Assets",
+            "type": "number",
+            "min": 0.00146895261799573,
+            "max": 1.0,
+            "default": 0.38478343479415,
+            "step": 0.01
+        },
+        {
+            "name": " Current Assets/Total Assets",
+            "label": "Current Assets/Total Assets",
+            "type": "number",
+            "min": 0.00140729485020264,
+            "max": 0.998799978746396,
+            "default": 0.514291464076892,
+            "step": 0.01
+        },
+        {
+            "name": " Cash/Total Assets",
+            "label": "Cash/Total Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.0738012253464923,
+            "step": 0.01
+        },
+        {
+            "name": " Quick Assets/Current Liability",
+            "label": "Quick Assets/Current Liability",
+            "type": "number",
+            "min": 0.000119993107783067,
+            "max": 7540000000.0,
+            "default": 0.00787758673753675,
+            "step": 0.01
+        },
+        {
+            "name": " Cash/Current Liability",
+            "label": "Cash/Current Liability",
+            "type": "number",
+            "min": 0.0,
+            "max": 9650000000.0,
+            "default": 0.00478583978650619,
+            "step": 0.01
+        },
+        {
+            "name": " Current Liability to Assets",
+            "label": "Current Liability To Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.0823170344365502,
+            "step": 0.01
+        },
+        {
+            "name": " Operating Funds to Liability",
+            "label": "Operating Funds To Liability",
+            "type": "number",
+            "min": 0.0147233818717421,
+            "max": 0.776297380303221,
+            "default": 0.348605748822716,
+            "step": 0.01
+        },
+        {
+            "name": " Inventory/Working Capital",
+            "label": "Inventory/Working Capital",
+            "type": "number",
+            "min": 0.0753970857587847,
+            "max": 0.466867996035203,
+            "default": 0.27717789454065,
+            "step": 0.01
+        },
+        {
+            "name": " Inventory/Current Liability",
+            "label": "Inventory/Current Liability",
+            "type": "number",
+            "min": 0.0,
+            "max": 9200000000.0,
+            "default": 0.00662265928799373,
+            "step": 0.01
+        },
+        {
+            "name": " Current Liabilities/Liability",
+            "label": "Current Liabilities/Liability",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.809691308536107,
+            "step": 0.01
+        },
+        {
+            "name": " Working Capital/Equity",
+            "label": "Working Capital/Equity",
+            "type": "number",
+            "min": 0.507148782053394,
+            "max": 1.0,
+            "default": 0.735982467917877,
+            "step": 0.01
+        },
+        {
+            "name": " Current Liabilities/Equity",
+            "label": "Current Liabilities/Equity",
+            "type": "number",
+            "min": 0.15381128977072,
+            "max": 0.775889787059567,
+            "default": 0.329663729925693,
+            "step": 0.01
+        },
+        {
+            "name": " Long-term Liability to Current Assets",
+            "label": "Long-Term Liability To Current Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 9450000000.0,
+            "default": 0.0019180331870526,
+            "step": 0.01
+        },
+        {
+            "name": " Retained Earnings to Total Assets",
+            "label": "Retained Earnings To Total Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.998858027137315,
+            "default": 0.937552052393016,
+            "step": 0.01
+        },
+        {
+            "name": " Total income/Total expense",
+            "label": "Total Income/Total Expense",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.00233441364918214,
+            "step": 0.01
+        },
+        {
+            "name": " Total expense/Assets",
+            "label": "Total Expense/Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.0228503701776235,
+            "step": 0.01
+        },
+        {
+            "name": " Current Asset Turnover Rate",
+            "label": "Current Asset Turnover Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 10000000000.0,
+            "default": 0.000198406299999238,
+            "step": 0.01
+        },
+        {
+            "name": " Quick Asset Turnover Rate",
+            "label": "Quick Asset Turnover Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 10000000000.0,
+            "default": 0.000226077459513241,
+            "step": 0.01
+        },
+        {
+            "name": " Working capitcal Turnover Rate",
+            "label": "Working Capitcal Turnover Rate",
+            "type": "number",
+            "min": 0.593136407041395,
+            "max": 1.0,
+            "default": 0.593962843840218,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Turnover Rate",
+            "label": "Cash Turnover Rate",
+            "type": "number",
+            "min": 0.0,
+            "max": 10000000000.0,
+            "default": 1110000000.0,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Flow to Sales",
+            "label": "Cash Flow To Sales",
+            "type": "number",
+            "min": 0.661813990168014,
+            "max": 1.0,
+            "default": 0.671573856836719,
+            "step": 0.01
+        },
+        {
+            "name": " Fixed Assets to Assets",
+            "label": "Fixed Assets To Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.203262507572552,
+            "step": 0.01
+        },
+        {
+            "name": " Equity to Long-term Liability",
+            "label": "Equity To Long-Term Liability",
+            "type": "number",
+            "min": 0.0258510850561139,
+            "max": 1.0,
+            "default": 0.112329823980752,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Flow to Total Assets",
+            "label": "Cash Flow To Total Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.64536043693907,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Flow to Liability",
+            "label": "Cash Flow To Liability",
+            "type": "number",
+            "min": 0.0280556778238809,
+            "max": 1.0,
+            "default": 0.459734423336043,
+            "step": 0.01
+        },
+        {
+            "name": " CFO to Assets",
+            "label": "Cfo To Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.593425859708305,
+            "step": 0.01
+        },
+        {
+            "name": " Cash Flow to Equity",
+            "label": "Cash Flow To Equity",
+            "type": "number",
+            "min": 0.0619641709087753,
+            "max": 1.0,
+            "default": 0.314952752072916,
+            "step": 0.01
+        },
+        {
+            "name": " Current Liability to Current Assets",
+            "label": "Current Liability To Current Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.0275989625584495,
+            "step": 0.01
+        },
+        {
+            "name": " Liability-Assets Flag",
+            "label": "Liability-Assets Flag",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.0,
+            "step": 0.01
+        },
+        {
+            "name": " Net Income to Total Assets",
+            "label": "Net Income To Total Assets",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.810467178670001,
+            "step": 0.01
+        },
+        {
+            "name": " Total assets to GNP price",
+            "label": "Total Assets To Gnp Price",
+            "type": "number",
+            "min": 0.0,
+            "max": 9390000000.0,
+            "default": 0.00200262540623846,
+            "step": 0.01
+        },
+        {
+            "name": " No-credit Interval",
+            "label": "No-Credit Interval",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.623873958867364,
+            "step": 0.01
+        },
+        {
+            "name": " Gross Profit to Sales",
+            "label": "Gross Profit To Sales",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.665149206909514,
+            "default": 0.605985618322465,
+            "step": 0.01
+        },
+        {
+            "name": " Net Income to Stockholder's Equity",
+            "label": "Net Income To Stockholder'S Equity",
+            "type": "number",
+            "min": 0.344652473106317,
+            "max": 1.0,
+            "default": 0.841159741727807,
+            "step": 0.01
+        },
+        {
+            "name": " Liability to Equity",
+            "label": "Liability To Equity",
+            "type": "number",
+            "min": 0.133502904798771,
+            "max": 0.652346901624842,
+            "default": 0.278760689871408,
+            "step": 0.01
+        },
+        {
+            "name": " Degree of Financial Leverage (DFL)",
+            "label": "Degree Of Financial Leverage (Dfl)",
+            "type": "number",
+            "min": 0.000789451768983322,
+            "max": 1.0,
+            "default": 0.0268086692049862,
+            "step": 0.01
+        },
+        {
+            "name": " Interest Coverage Ratio (Interest expense to EBIT)",
+            "label": "Interest Coverage Ratio (Interest Expense To Ebit)",
+            "type": "number",
+            "min": 0.0,
+            "max": 1.0,
+            "default": 0.56525452583008,
+            "step": 0.01
+        },
+        {
+            "name": " Equity to Liability",
+            "label": "Equity To Liability",
+            "type": "number",
+            "min": 0.0,
+            "max": 0.942729041277619,
+            "default": 0.0339137801360375,
+            "step": 0.01
+        }
+    ]
+}

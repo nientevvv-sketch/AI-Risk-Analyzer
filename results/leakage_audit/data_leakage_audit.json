@@ -1,0 +1,55 @@
+{
+    "dataset": {
+        "file": "C:\\Users\\hw\\AI-Risk-Analyzer\\data\\data.csv",
+        "rows": 6819,
+        "columns": 96,
+        "features": 95
+    },
+    "target_distribution": {
+        "1": {
+            "count": 220,
+            "percentage": 3.22628
+        },
+        "0": {
+            "count": 6599,
+            "percentage": 96.77372
+        }
+    },
+    "duplicate_rows": 0,
+    "duplicate_feature_rows": 0,
+    "duplicate_feature_rows_with_conflicting_labels": 0,
+    "duplicate_column_names": [],
+    "constant_features": [
+        " Net Income Flag"
+    ],
+    "features_identical_to_target": [],
+    "exact_duplicate_feature_columns": [
+        [
+            " Current Liabilities/Liability",
+            " Current Liability to Liability"
+        ],
+        [
+            " Current Liabilities/Equity",
+            " Current Liability to Equity"
+        ]
+    ],
+    "possible_identifier_columns": [
+        " Operating profit/Paid-in capital",
+        " Net profit before tax/Paid-in capital"
+    ],
+    "possible_time_columns": [
+        " Inventory Turnover Rate (times)",
+        " Net Worth Turnover Rate (times)"
+    ],
+    "removed_features": [
+        " Current Liability to Equity",
+        " Current Liability to Liability",
+        " Net Income Flag"
+    ],
+    "limitations": [
+        "This audit cannot establish absence of temporal leakage.",
+        "The released dataset has no explicit company identifier or observation date.",
+        "Company-level and chronological validation cannot be reconstructed from this file alone.",
+        "Feature names and structural checks cannot prove that all features were available before the bankruptcy event."
+    ]
+}

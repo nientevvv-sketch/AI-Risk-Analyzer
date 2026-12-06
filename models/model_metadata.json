@@ -1,7 +1,7 @@
 {
   "task_name": "Company Bankruptcy Prediction",
   "positive_class": 1,
-  "threshold": 0.5,
+  "threshold": 0.17,
   "features": [
     {
       "name": " ROA(C) before interest and depreciation before interest",
@@ -99,7 +99,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9990000000.0,
-      "default": 0.0002752148554965,
+      "default": 0.00027521485549659,
       "step": 0.01
     },
     {
@@ -126,7 +126,7 @@
       "type": "number",
       "min": 0.0,
       "max": 990000000.0,
-      "default": 0.0003210321032103,
+      "default": 0.000321032103210321,
       "step": 0.01
     },
     {
@@ -205,7 +205,7 @@
       "name": " Per Share Net profit before tax (Yuan ¥)",
       "label": " Per Share Net Profit Before Tax (Yuan ¥)",
       "type": "number",
-      "min": 0.0091135045567522,
+      "min": 0.00911350455675226,
       "max": 1.0,
       "default": 0.179407998794909,
       "step": 0.01
@@ -270,7 +270,7 @@
       "type": "number",
       "min": 0.0,
       "max": 1350000000.0,
-      "default": 0.0004612318451255,
+      "default": 0.000461231845125518,
       "step": 0.01
     },
     {
@@ -306,7 +306,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9230000000.0,
-      "default": 0.0073631886730539,
+      "default": 0.00736318867305396,
       "step": 0.01
     },
     {
@@ -324,7 +324,7 @@
       "type": "number",
       "min": 0.0,
       "max": 5930000000.0,
-      "default": 0.0055417248014298,
+      "default": 0.00554172480142989,
       "step": 0.01
     },
     {
@@ -369,7 +369,7 @@
       "type": "number",
       "min": 0.0,
       "max": 1.0,
-      "default": 0.0053658477137564,
+      "default": 0.00536584771375646,
       "step": 0.01
     },
     {
@@ -414,7 +414,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9740000000.0,
-      "default": 0.0009698396112525,
+      "default": 0.000969839611252574,
       "step": 0.01
     },
     {
@@ -423,16 +423,16 @@
       "type": "number",
       "min": 0.0,
       "max": 9730000000.0,
-      "default": 0.0065597287985073,
+      "default": 0.00655972879850737,
       "step": 0.01
     },
     {
       "name": " Inventory Turnover Rate (times)",
       "label": " Inventory Turnover Rate (Times)",
       "type": "number",
-      "min": 0.0001001222676317,
+      "min": 0.000100122267631789,
       "max": 9990000000.0,
-      "default": 0.0007325739963745,
+      "default": 0.00073257399637458,
       "step": 0.01
     },
     {
@@ -441,7 +441,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9990000000.0,
-      "default": 0.0005862857549204,
+      "default": 0.00058628575492045,
       "step": 0.01
     },
     {
@@ -477,7 +477,7 @@
       "type": "number",
       "min": 0.0,
       "max": 8900000000.0,
-      "default": 0.0077899875530896,
+      "default": 0.00778998755308962,
       "step": 0.01
     },
     {
@@ -493,7 +493,7 @@
       "name": " Quick Assets/Total Assets",
       "label": " Quick Assets/Total Assets",
       "type": "number",
-      "min": 0.0014689526179957,
+      "min": 0.00146895261799573,
       "max": 1.0,
       "default": 0.387411684036527,
       "step": 0.01
@@ -502,7 +502,7 @@
       "name": " Current Assets/Total Assets",
       "label": " Current Assets/Total Assets",
       "type": "number",
-      "min": 0.0014072948502026,
+      "min": 0.00140729485020264,
       "max": 1.0,
       "default": 0.515921213525164,
       "step": 0.01
@@ -520,9 +520,9 @@
       "name": " Quick Assets/Current Liability",
       "label": " Quick Assets/Current Liability",
       "type": "number",
-      "min": 0.000119993107783,
+      "min": 0.000119993107783067,
       "max": 8820000000.0,
-      "default": 0.0078794962254472,
+      "default": 0.00787949622544726,
       "step": 0.01
     },
     {
@@ -531,7 +531,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9650000000.0,
-      "default": 0.0048403330744541,
+      "default": 0.00484033307445411,
       "step": 0.01
     },
     {
@@ -567,7 +567,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9910000000.0,
-      "default": 0.0065220343718871,
+      "default": 0.00652203437188717,
       "step": 0.01
     },
     {
@@ -603,7 +603,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9450000000.0,
-      "default": 0.0019441869775026,
+      "default": 0.00194418697750266,
       "step": 0.01
     },
     {
@@ -621,7 +621,7 @@
       "type": "number",
       "min": 0.0,
       "max": 1.0,
-      "default": 0.0023341532382643,
+      "default": 0.00233415323826432,
       "step": 0.01
     },
     {
@@ -639,7 +639,7 @@
       "type": "number",
       "min": 0.0,
       "max": 10000000000.0,
-      "default": 0.0001982660445749,
+      "default": 0.000198266044574957,
       "step": 0.01
     },
     {
@@ -648,7 +648,7 @@
       "type": "number",
       "min": 0.0,
       "max": 10000000000.0,
-      "default": 0.0002268860655258,
+      "default": 0.000226886065525867,
       "step": 0.01
     },
     {
@@ -783,7 +783,7 @@
       "type": "number",
       "min": 0.0,
       "max": 9820000000.0,
-      "default": 0.0020661455217342,
+      "default": 0.00206614552173426,
       "step": 0.01
     },
     {
