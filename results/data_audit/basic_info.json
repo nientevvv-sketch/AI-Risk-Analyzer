@@ -1,0 +1,12 @@
+{
+    "rows": 6819,
+    "columns_including_target": 96,
+    "features": 95,
+    "duplicate_rows": 0,
+    "duplicate_column_names": 0,
+    "missing_target_values": 0,
+    "target_unique_values": [
+        0,
+        1
+    ]
+}

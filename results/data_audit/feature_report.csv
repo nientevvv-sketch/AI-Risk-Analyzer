@@ -1,0 +1,96 @@
+,dtype,unique_values,missing_values,missing_percentage
+ ROA(C) before interest and depreciation before interest,float64,3333,0,0.0
+ ROA(A) before interest and % after tax,float64,3151,0,0.0
+ ROA(B) before interest and depreciation after tax,float64,3160,0,0.0
+ Operating Gross Margin,float64,3781,0,0.0
+ Realized Sales Gross Margin,float64,3788,0,0.0
+ Operating Profit Rate,float64,3376,0,0.0
+ Pre-tax net Interest Rate,float64,3789,0,0.0
+ After-tax net Interest Rate,float64,3604,0,0.0
+ Non-industry income and expenditure/revenue,float64,2551,0,0.0
+ Continuous interest rate (after tax),float64,3617,0,0.0
+ Operating Expense Rate,float64,2966,0,0.0
+ Research and development expense rate,float64,1536,0,0.0
+ Cash flow rate,float64,5557,0,0.0
+ Interest-bearing debt interest rate,float64,1080,0,0.0
+ Tax rate (A),float64,2488,0,0.0
+ Net Value Per Share (B),float64,2278,0,0.0
+ Net Value Per Share (A),float64,2285,0,0.0
+ Net Value Per Share (C),float64,2284,0,0.0
+ Persistent EPS in the Last Four Seasons,float64,1358,0,0.0
+ Cash Flow Per Share,float64,1545,0,0.0
+ Revenue Per Share (Yuan ¥),float64,3807,0,0.0
+ Operating Profit Per Share (Yuan ¥),float64,1236,0,0.0
+ Per Share Net profit before tax (Yuan ¥),float64,1522,0,0.0
+ Realized Sales Gross Profit Growth Rate,float64,5583,0,0.0
+ Operating Profit Growth Rate,float64,6249,0,0.0
+ After-tax Net Profit Growth Rate,float64,6246,0,0.0
+ Regular Net Profit Growth Rate,float64,6253,0,0.0
+ Continuous Net Profit Growth Rate,float64,6270,0,0.0
+ Total Asset Growth Rate,float64,1751,0,0.0
+ Net Value Growth Rate,float64,4502,0,0.0
+ Total Asset Return Growth Rate Ratio,float64,2903,0,0.0
+ Cash Reinvestment %,float64,3599,0,0.0
+ Current Ratio,float64,6132,0,0.0
+ Quick Ratio,float64,6094,0,0.0
+ Interest Expense Ratio,float64,3794,0,0.0
+ Total debt/Total net worth,float64,5518,0,0.0
+ Debt ratio %,float64,4208,0,0.0
+ Net worth/Assets,float64,4208,0,0.0
+ Long-term fund suitability ratio (A),float64,6523,0,0.0
+ Borrowing dependency,float64,4338,0,0.0
+ Contingent liabilities/Net worth,float64,1855,0,0.0
+ Operating profit/Paid-in capital,float64,4423,0,0.0
+ Net profit before tax/Paid-in capital,float64,4785,0,0.0
+ Inventory and accounts receivable/Net value,float64,5289,0,0.0
+ Total Asset Turnover,float64,381,0,0.0
+ Accounts Receivable Turnover,float64,1593,0,0.0
+ Average Collection Days,float64,5451,0,0.0
+ Inventory Turnover Rate (times),float64,2397,0,0.0
+ Fixed Assets Turnover Frequency,float64,2451,0,0.0
+ Net Worth Turnover Rate (times),float64,741,0,0.0
+ Revenue per person,float64,5667,0,0.0
+ Operating profit per person,float64,3023,0,0.0
+ Allocation rate per person,float64,6768,0,0.0
+ Working Capital to Total Assets,float64,6819,0,0.0
+ Quick Assets/Total Assets,float64,6819,0,0.0
+ Current Assets/Total Assets,float64,6819,0,0.0
+ Cash/Total Assets,float64,6819,0,0.0
+ Quick Assets/Current Liability,float64,6819,0,0.0
+ Cash/Current Liability,float64,6816,0,0.0
+ Current Liability to Assets,float64,6819,0,0.0
+ Operating Funds to Liability,float64,6819,0,0.0
+ Inventory/Working Capital,float64,6593,0,0.0
+ Inventory/Current Liability,float64,6590,0,0.0
+ Current Liabilities/Liability,float64,6627,0,0.0
+ Working Capital/Equity,float64,6819,0,0.0
+ Current Liabilities/Equity,float64,6819,0,0.0
+ Long-term Liability to Current Assets,float64,4249,0,0.0
+ Retained Earnings to Total Assets,float64,6819,0,0.0
+ Total income/Total expense,float64,6819,0,0.0
+ Total expense/Assets,float64,6819,0,0.0
+ Current Asset Turnover Rate,float64,6261,0,0.0
+ Quick Asset Turnover Rate,float64,5377,0,0.0
+ Working capitcal Turnover Rate,float64,6819,0,0.0
+ Cash Turnover Rate,float64,4023,0,0.0
+ Cash Flow to Sales,float64,6819,0,0.0
+ Fixed Assets to Assets,float64,6814,0,0.0
+ Current Liability to Liability,float64,6627,0,0.0
+ Current Liability to Equity,float64,6819,0,0.0
+ Equity to Long-term Liability,float64,4251,0,0.0
+ Cash Flow to Total Assets,float64,6819,0,0.0
+ Cash Flow to Liability,float64,6819,0,0.0
+ CFO to Assets,float64,6819,0,0.0
+ Cash Flow to Equity,float64,6819,0,0.0
+ Current Liability to Current Assets,float64,6819,0,0.0
+ Liability-Assets Flag,int64,2,0,0.0
+ Net Income to Total Assets,float64,6819,0,0.0
+ Total assets to GNP price,float64,6818,0,0.0
+ No-credit Interval,float64,6819,0,0.0
+ Gross Profit to Sales,float64,6816,0,0.0
+ Net Income to Stockholder's Equity,float64,6819,0,0.0
+ Liability to Equity,float64,6819,0,0.0
+ Degree of Financial Leverage (DFL),float64,6240,0,0.0
+ Interest Coverage Ratio (Interest expense to EBIT),float64,6240,0,0.0
+ Net Income Flag,int64,1,0,0.0
+ Equity to Liability,float64,6819,0,0.0

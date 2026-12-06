@@ -10,7 +10,7 @@ from sklearn.pipeline import Pipeline
 from models.model_metadata import save_model_metadata
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
-DATA_PATH = ROOT_DIR / "data.csv"
+DATA_PATH = ROOT_DIR / "data" / "data.csv"
 MODEL_PATH = ROOT_DIR / "models" / "risk_model.joblib"
 TARGET = "Bankrupt?"
 RANDOM_STATE = 42

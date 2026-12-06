@@ -1,0 +1,98 @@
+{
+    "experiment": "Repeated Stratified Holdout Validation",
+    "repeats": 10,
+    "split": {
+        "train": 0.6,
+        "validation": 0.2,
+        "test": 0.2
+    },
+    "model": {
+        "type": "RandomForestClassifier",
+        "n_estimators": 200,
+        "class_weight": "balanced_subsample",
+        "random_state": 42
+    },
+    "threshold_selection": {
+        "metric": "F2",
+        "beta": 2,
+        "range": [
+            0.05,
+            0.95
+        ],
+        "step": 0.01
+    },
+    "summary": {
+        "threshold": {
+            "mean": 0.12600000000000003,
+            "std": 0.04671426144361294,
+            "min": 0.060000000000000005,
+            "max": 0.19
+        },
+        "validation_f2": {
+            "mean": 0.5759188466768614,
+            "std": 0.04772819464466878,
+            "min": 0.4856115107913669,
+            "max": 0.6326530612244898
+        },
+        "accuracy": {
+            "mean": 0.9370234604105573,
+            "std": 0.020723160929688234,
+            "min": 0.8892961876832844,
+            "max": 0.9574780058651027
+        },
+        "balanced_accuracy": {
+            "mean": 0.7829166666666667,
+            "std": 0.049050210844182804,
+            "min": 0.7003787878787879,
+            "max": 0.8545454545454545
+        },
+        "precision": {
+            "mean": 0.2996467618128578,
+            "std": 0.05715975809939753,
+            "min": 0.1834319526627219,
+            "max": 0.3793103448275862
+        },
+        "recall": {
+            "mean": 0.6181818181818182,
+            "std": 0.11378777791223386,
+            "min": 0.4318181818181818,
+            "max": 0.7727272727272727
+        },
+        "f1": {
+            "mean": 0.3948452074021708,
+            "std": 0.04958144035166806,
+            "min": 0.29107981220657275,
+            "max": 0.47058823529411764
+        },
+        "f2": {
+            "mean": 0.49810740860896824,
+            "std": 0.05828761935319432,
+            "min": 0.4025423728813559,
+            "max": 0.5970149253731343
+        },
+        "roc_auc": {
+            "mean": 0.9216735537190083,
+            "std": 0.019977763646934755,
+            "min": 0.884349173553719,
+            "max": 0.9519369834710745
+        },
+        "pr_auc": {
+            "mean": 0.3653794383945689,
+            "std": 0.08090166873886721,
+            "min": 0.2677549887977263,
+            "max": 0.5294953344411956
+        },
+        "baseline_pr_auc": {
+            "mean": 0.032258064516129024,
+            "std": 7.314236392868128e-18,
+            "min": 0.03225806451612903,
+            "max": 0.03225806451612903
+        }
+    },
+    "limitations": [
+        "Test sets from different repetitions can overlap.",
+        "This experiment measures sensitivity to random splitting.",
+        "It does not establish generalization to unseen companies.",
+        "It does not replace temporal or company-level validation."
+    ]
+}

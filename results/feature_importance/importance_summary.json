@@ -1,0 +1,134 @@
+{
+    "model": "risk_model_92_candidate",
+    "test_rows": 1364,
+    "features": 92,
+    "positive_cases": 44,
+    "threshold": 0.08000000000000002,
+    "scoring_metric": "average_precision",
+    "n_repeats": 10,
+    "baseline_pr_auc": 0.4661354610589683,
+    "baseline_roc_auc": 0.9620437327823692,
+    "top_20_features": [
+        {
+            "rank": 1,
+            "feature": " Inventory/Working Capital",
+            "importance_mean": 0.05104462018687432,
+            "importance_std": 0.004202244241236414
+        },
+        {
+            "rank": 2,
+            "feature": " Quick Ratio",
+            "importance_mean": 0.0479033064844854,
+            "importance_std": 0.024298119120482214
+        },
+        {
+            "rank": 3,
+            "feature": " Total assets to GNP price",
+            "importance_mean": 0.04524479754144193,
+            "importance_std": 0.010818631493290166
+        },
+        {
+            "rank": 4,
+            "feature": " Borrowing dependency",
+            "importance_mean": 0.043378271039035854,
+            "importance_std": 0.015427060011095856
+        },
+        {
+            "rank": 5,
+            "feature": " Continuous interest rate (after tax)",
+            "importance_mean": 0.03063505617856956,
+            "importance_std": 0.015257590160250354
+        },
+        {
+            "rank": 6,
+            "feature": " Persistent EPS in the Last Four Seasons",
+            "importance_mean": 0.027220801243579472,
+            "importance_std": 0.02077774821611048
+        },
+        {
+            "rank": 7,
+            "feature": " Interest-bearing debt interest rate",
+            "importance_mean": 0.02498572958360838,
+            "importance_std": 0.0118170807842294
+        },
+        {
+            "rank": 8,
+            "feature": " Retained Earnings to Total Assets",
+            "importance_mean": 0.019746170518763522,
+            "importance_std": 0.01722571251516102
+        },
+        {
+            "rank": 9,
+            "feature": " ROA(C) before interest and depreciation before interest",
+            "importance_mean": 0.01779205286799792,
+            "importance_std": 0.018333729005546397
+        },
+        {
+            "rank": 10,
+            "feature": " Total debt/Total net worth",
+            "importance_mean": 0.017588090949860503,
+            "importance_std": 0.017486108197962657
+        },
+        {
+            "rank": 11,
+            "feature": " Revenue per person",
+            "importance_mean": 0.017529597923672313,
+            "importance_std": 0.012128141274797196
+        },
+        {
+            "rank": 12,
+            "feature": " Allocation rate per person",
+            "importance_mean": 0.016234612401041366,
+            "importance_std": 0.005599472461539363
+        },
+        {
+            "rank": 13,
+            "feature": " Cash Flow to Total Assets",
+            "importance_mean": 0.015112758237387813,
+            "importance_std": 0.010980752433009975
+        },
+        {
+            "rank": 14,
+            "feature": " Working Capital to Total Assets",
+            "importance_mean": 0.015018773217222947,
+            "importance_std": 0.016607828643320922
+        },
+        {
+            "rank": 15,
+            "feature": " Cash Flow to Liability",
+            "importance_mean": 0.013991557243514136,
+            "importance_std": 0.018997363112741077
+        },
+        {
+            "rank": 16,
+            "feature": " Research and development expense rate",
+            "importance_mean": 0.01322076222738965,
+            "importance_std": 0.00880715621335309
+        },
+        {
+            "rank": 17,
+            "feature": " Net worth/Assets",
+            "importance_mean": 0.012654967183102678,
+            "importance_std": 0.015509174545024393
+        },
+        {
+            "rank": 18,
+            "feature": " Long-term fund suitability ratio (A)",
+            "importance_mean": 0.012529221335719565,
+            "importance_std": 0.0035060267114942817
+        },
+        {
+            "rank": 19,
+            "feature": " Quick Assets/Current Liability",
+            "importance_mean": 0.012026397927921323,
+            "importance_std": 0.013689249448186927
+        },
+        {
+            "rank": 20,
+            "feature": " Cash Turnover Rate",
+            "importance_mean": 0.011645743957977855,
+            "importance_std": 0.01604551499042736
+        }
+    ],
+    "interpretation": "Importance measures the decrease in test PR-AUC after randomly permuting one feature. Higher positive values indicate greater predictive importance. Negative values do not prove that a feature is harmful."
+}

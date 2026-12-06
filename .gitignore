@@ -213,8 +213,34 @@ tempCodeRunnerFile.py
 
 # Marimo
 marimo/_static/
-marimo/_lsp/
+marimo/_lsp/ 
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+data/
+*.joblib
+*.pkl
+
+*.xlsx
+*.xls
+*.xlsm
 __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+@"
+
+# Model binaries
+models/*.joblib
+models/*.pkl
+
+# Row-level predictions
+results/**/test_predictions.csv
+"@ | Add-Content .gitignore

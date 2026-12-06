@@ -1,0 +1,18 @@
+{
+    "task": "Company Bankruptcy Prediction",
+    "positive_class": 1,
+    "model": "Random Forest",
+    "random_state": 42,
+    "test_size": 0.2,
+    "total_observations": 6819,
+    "training_observations": 5455,
+    "test_observations": 1364,
+    "number_of_features": 95,
+    "accuracy": 0.9714076246334311,
+    "balanced_accuracy": 0.5897727272727272,
+    "precision": 0.7272727272727273,
+    "recall": 0.18181818181818182,
+    "f1": 0.2909090909090909,
+    "roc_auc": 0.9406766528925621,
+    "pr_auc": 0.5030865442859919
+}
