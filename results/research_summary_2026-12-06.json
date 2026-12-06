@@ -1,0 +1,141 @@
+{
+  "experiment_date": "2026-12-06",
+  "dataset": {
+    "rows": 6819,
+    "original_features": 95,
+    "cleaned_features": 92,
+    "target": "Bankrupt?",
+    "positive_class": 1,
+    "positive_rows": 220,
+    "negative_rows": 6599,
+    "positive_prevalence": 0.032263
+  },
+  "candidate_holdout": {
+    "split": "stratified 60/20/20",
+    "random_state": 42,
+    "model": "RandomForestClassifier",
+    "n_estimators": 200,
+    "class_weight": "balanced_subsample",
+    "threshold_selected_on": "validation",
+    "threshold": 0.08,
+    "test_rows": 1364,
+    "test_positive_rows": 44,
+    "accuracy": 0.9274,
+    "balanced_accuracy": 0.8527,
+    "precision": 0.2764,
+    "recall": 0.7727,
+    "f1": 0.4072,
+    "f2": 0.5686,
+    "roc_auc": 0.962,
+    "pr_auc": 0.4661,
+    "confusion_matrix": {
+      "tn": 1231,
+      "fp": 89,
+      "fn": 10,
+      "tp": 34
+    }
+  },
+  "repeated_holdout": {
+    "repeats": 10,
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "threshold": {
+      "mean": 0.126,
+      "std": 0.0467,
+      "min": 0.06,
+      "max": 0.19
+    },
+    "validation_f2": {
+      "mean": 0.5759,
+      "std": 0.0477,
+      "min": 0.4856,
+      "max": 0.6327
+    },
+    "accuracy": {
+      "mean": 0.937,
+      "std": 0.0207,
+      "min": 0.8893,
+      "max": 0.9575
+    },
+    "balanced_accuracy": {
+      "mean": 0.7829,
+      "std": 0.0491,
+      "min": 0.7004,
+      "max": 0.8545
+    },
+    "precision": {
+      "mean": 0.2996,
+      "std": 0.0572,
+      "min": 0.1834,
+      "max": 0.3793
+    },
+    "recall": {
+      "mean": 0.6182,
+      "std": 0.1138,
+      "min": 0.4318,
+      "max": 0.7727
+    },
+    "f1": {
+      "mean": 0.3948,
+      "std": 0.0496,
+      "min": 0.2911,
+      "max": 0.4706
+    },
+    "f2": {
+      "mean": 0.4981,
+      "std": 0.0583,
+      "min": 0.4025,
+      "max": 0.597
+    },
+    "roc_auc": {
+      "mean": 0.9217,
+      "std": 0.02,
+      "min": 0.8843,
+      "max": 0.9519
+    },
+    "pr_auc": {
+      "mean": 0.3654,
+      "std": 0.0809,
+      "min": 0.2678,
+      "max": 0.5295
+    },
+    "baseline_pr_auc": 0.0323
+  },
+  "calibration": {
+    "brier_score": 0.022489,
+    "log_loss": 0.07595,
+    "calibrated_probability_claim": false
+  },
+  "feature_set_cv": {
+    "folds": 5,
+    "repeats": 3,
+    "baseline_95": {
+      "roc_auc_mean": 0.9345,
+      "roc_auc_std": 0.0134,
+      "pr_auc_mean": 0.4193,
+      "pr_auc_std": 0.0524
+    },
+    "cleaned_92": {
+      "roc_auc_mean": 0.9352,
+      "roc_auc_std": 0.0113,
+      "pr_auc_mean": 0.4263,
+      "pr_auc_std": 0.0482
+    },
+    "significant_improvement_established": false
+  },
+  "caveats": [
+    "Repeated random splits are internal validation, not external or temporal validation.",
+    "No company IDs or observation dates are available.",
+    "The GitHub app/training code has not yet been synchronized with the locally validated 92-feature candidate."
+  ]
+}
