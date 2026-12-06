@@ -4,10 +4,10 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-ROOT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = Path(__file__).resolve().parents[1]
 
-MODEL_PATH = ROOT_DIR / "models" / "risk_model.joblib"
-METADATA_PATH = ROOT_DIR / "models" / "model_metadata.json"
+MODEL_PATH = ROOT_DIR / "models" / "risk_model_92_candidate.joblib"
+METADATA_PATH = ROOT_DIR / "models" / "model_metadata_92_candidate.json"
 
 
 # Configure the Streamlit page metadata and overall layout.
